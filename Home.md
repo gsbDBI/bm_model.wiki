@@ -12,5 +12,5 @@ In addition to homework data, our partner company also collects exam data. Diffe
 
 # Paper draft
 
-[[May 8th 2021 draft|files/Shi_Athey_student_model_draft_20210508.pdf]]
-The active overleaf draft can be found [here](https://www.overleaf.com/read/rxhswchbrryd)
+- [[May 8th 2021 draft|files/Shi_Athey_student_model_draft_20210508.pdf]]
+- The active overleaf draft can be found [here](https://www.overleaf.com/read/rxhswchbrryd)
